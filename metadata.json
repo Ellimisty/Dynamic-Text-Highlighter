@@ -1,0 +1,5 @@
+{
+  "name": "Dynamic Text Highlighter",
+  "description": "An interactive text editor that dynamically highlights a user-defined list of words within the main text, providing instant visual feedback as you type.",
+  "requestFramePermissions": []
+}
